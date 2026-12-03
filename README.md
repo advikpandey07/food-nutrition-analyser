@@ -46,8 +46,8 @@ Every pipeline run is tracked in **MLflow** (dataset sizes, quarantine counts, p
 
 ## 🏗️ Architecture
 
-![Workflow diagram](<img width="1568" height="408" alt="workflow_diagram" src="https://github.com/user-attachments/assets/25460b79-f803-4bad-bc05-13f072d85b70" />
-)
+<img width="1568" height="408" alt="workflow_diagram" src="https://github.com/user-attachments/assets/25460b79-f803-4bad-bc05-13f072d85b70" />
+
 
 | Layer | Path | Rows | Responsibility |
 |---|---|---|---|
