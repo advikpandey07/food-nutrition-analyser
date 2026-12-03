@@ -6,15 +6,6 @@ This document walks through what happens when you run the project, from raw data
 
 Workflow diagram<img width="1568" height="408" alt="workflow_diagram" src="https://github.com/user-attachments/assets/25460b79-f803-4bad-bc05-13f072d85b70" />
 
-```mermaid
-flowchart LR
-    A["1. Bronze<br/>pipeline.py<br/>1,200 rows, ~8% missing"] --> B["2. Silver<br/>validation.py<br/>Pydantic + Atwater 4-4-9<br/>1,175 valid / 25 quarantined"]
-    B --> C["3. Gold<br/>transformers.py<br/>MacroImputer + FeatureEngineer<br/>1,175 rows x 13 features"]
-    C --> D["4. Dashboard<br/>app.py<br/>Streamlit + Plotly"]
-    A -.-> M[("MLflow")]
-    B -.-> M
-    C -.-> M
-```
 
 ## Step 1: Bronze (ingestion)
 
