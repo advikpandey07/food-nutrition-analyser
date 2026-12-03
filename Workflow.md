@@ -4,7 +4,7 @@ This document walks through what happens when you run the project, from raw data
 
 ## Overview
 
-![Workflow diagram](<img width="1568" height="408" alt="workflow_diagram" src="https://github.com/user-attachments/assets/25460b79-f803-4bad-bc05-13f072d85b70" />
+Workflow diagram(<img width="1568" height="408" alt="workflow_diagram" src="https://github.com/user-attachments/assets/25460b79-f803-4bad-bc05-13f072d85b70" />
 )
 
 ```mermaid
