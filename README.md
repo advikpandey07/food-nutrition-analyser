@@ -158,16 +158,6 @@ food-nutrition-analyser/
 └── data/                # Generated: raw/ validated/ gold/
 ```
 
-## 🖼️ Code Screenshots
-
- [`app.py`](<img width="2400" height="6290" alt="app_py" src="https://github.com/user-attachments/assets/93f861f1-2a73-4e2e-9de0-9a236d109918" />) | Streamlit dashboard 
- [`pipeline.py`](<img width="2298" height="4598" alt="pipeline_py" src="https://github.com/user-attachments/assets/9a066db2-af68-43a5-b8a4-8fef14464154" />) | ETL and MLflow orchestration 
- [`validation.py`](<img width="2232" height="2734" alt="validation_py" src="https://github.com/user-attachments/assets/d476cf1c-e09d-41d9-8631-a0dda8a5c79f" />) | Pydantic and Atwater validation 
- [`transformers.py`](<img width="2096" height="3036" alt="transformers_py" src="https://github.com/user-attachments/assets/f898949c-c3b4-4885-bd66-16a74acdf92c" />) | Custom scikit-learn transformers 
- [`requirements.txt`](<img width="714" height="608" alt="requirements_txt" src="https://github.com/user-attachments/assets/1e698e26-de3f-46f6-ac63-ccfaba34625f" />) | Dependencies 
-
----
-
 ## 🧰 Tech Stack
 
 | Tool | Role |
