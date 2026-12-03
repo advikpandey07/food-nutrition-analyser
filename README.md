@@ -55,7 +55,6 @@ Every pipeline run is tracked in **MLflow** (dataset sizes, quarantine counts, p
 | Silver | `data/validated/silver_nutrition.parquet` | 1,175 | Records that passed Pydantic and Atwater checks (25 quarantined; 465 missing values remain) |
 | Gold | `data/gold/gold_nutrition_ml_ready.parquet` | 1,175 | Imputed + engineered features (13 columns, no missing values) |
 
-See [`docs/WORKFLOW.md`](docs/WORKFLOW.md) for a step-by-step walkthrough and [`docs/PROJECT_STRUCTURE.md`](docs/PROJECT_STRUCTURE.md) for a file-by-file breakdown.
 
 ### The Atwater check
 
@@ -79,8 +78,6 @@ A record is quarantined when `|theoretical − reported| > max(30, 0.3 × report
 ---
 
 ## 📊 Results
-
-Default run (`python pipeline.py`, seed 42). Mean protein-to-calorie ratio per category, from the 1,175 clean Gold records (also logged to MLflow):
 
 | Category | Clean records | Mean protein (g / 100 kcal) |
 |---|---:|---:|
@@ -161,26 +158,15 @@ food-nutrition-analyser/
 └── data/                # Generated: raw/ validated/ gold/
 ```
 
-Full details in [`docs/PROJECT_STRUCTURE.md`](docs/PROJECT_STRUCTURE.md).
-
----
-
 ## 🖼️ Code Screenshots
 
 | | |
 |---|---|
-| [`app.py`](docs/screenshots/app_py.png) | Streamlit dashboard |
-| [`pipeline.py`](docs/screenshots/pipeline_py.png) | ETL and MLflow orchestration |
-| [`validation.py`](docs/screenshots/validation_py.png) | Pydantic and Atwater validation |
-| [`transformers.py`](docs/screenshots/transformers_py.png) | Custom scikit-learn transformers |
-| [`requirements.txt`](docs/screenshots/requirements_txt.png) | Dependencies |
-
-<details>
-<summary>Preview: validation.py</summary>
-
-![validation.py](docs/screenshots/validation_py.png)
-
-</details>
+| [`app.py`](<img width="2400" height="6290" alt="app_py" src="https://github.com/user-attachments/assets/93f861f1-2a73-4e2e-9de0-9a236d109918" />) | Streamlit dashboard |
+| [`pipeline.py`](<img width="2298" height="4598" alt="pipeline_py" src="https://github.com/user-attachments/assets/9a066db2-af68-43a5-b8a4-8fef14464154" />) | ETL and MLflow orchestration |
+| [`validation.py`](<img width="2232" height="2734" alt="validation_py" src="https://github.com/user-attachments/assets/d476cf1c-e09d-41d9-8631-a0dda8a5c79f" />) | Pydantic and Atwater validation |
+| [`transformers.py`](<img width="2096" height="3036" alt="transformers_py" src="https://github.com/user-attachments/assets/f898949c-c3b4-4885-bd66-16a74acdf92c" />) | Custom scikit-learn transformers |
+| [`requirements.txt`](<img width="714" height="608" alt="requirements_txt" src="https://github.com/user-attachments/assets/1e698e26-de3f-46f6-ac63-ccfaba34625f" />) | Dependencies |
 
 ---
 
